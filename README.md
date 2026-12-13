@@ -13,7 +13,7 @@ Identitas Kelompok
 | Anggota | Harshanda Milani Amaliyah — [12550122162] |
 | Anggota | Mhd Daffie Al Kadri — [12550112126] |
 | Anggota | Fadhel Budhianto — [12550112172] |
-| Repository GitHub | [] |
+| Repository GitHub | [https://github.com/harshaamelia-collab/PROJEK-UAS-STRUKTUR-DATA-KELOMPOK-1.git] |
 
 > Lengkapi nama lengkap, NIM, nama kelompok, ketua, dan tautan GitHub sebelum pengumpulan.
 
